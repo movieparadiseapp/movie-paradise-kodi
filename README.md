@@ -12,12 +12,12 @@ Works with Kodi 19 (Matrix), 20 (Nexus) and 21 (Omega). Linking an account requi
 
 Installing the repository is recommended, since Kodi then keeps the add-on up to date.
 
-1. Download [repository.movieparadise-1.0.0.zip](https://github.com/talhakerpicci/movie-paradise-kodi/raw/repo/repository.movieparadise/repository.movieparadise-1.0.0.zip)
+1. Download [repository.movieparadise-1.0.1.zip](https://github.com/movieparadiseapp/movie-paradise-kodi/raw/repo/repository.movieparadise/repository.movieparadise-1.0.1.zip)
 2. In Kodi, enable **Settings > System > Add-ons > Unknown sources**
 3. Go to **Add-ons > Install from zip file** and pick the downloaded zip
 4. Go to **Add-ons > Install from repository > Movie Paradise Repository** and install **Movie Paradise**
 
-You can also install [the add-on zip](https://github.com/talhakerpicci/movie-paradise-kodi/tree/repo/service.movieparadise) directly the same way, without the repository, but then you won't get updates automatically.
+You can also install [the add-on zip](https://github.com/movieparadiseapp/movie-paradise-kodi/tree/repo/service.movieparadise) directly the same way, without the repository, but then you won't get updates automatically.
 
 ## Linking your account
 
